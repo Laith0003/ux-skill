@@ -33,6 +33,8 @@ pip install uxskill
 [![GitHub stars](https://img.shields.io/github/stars/Laith0003/ux-skill?style=social)](https://github.com/Laith0003/ux-skill/stargazers)
 [![PyPI downloads](https://img.shields.io/pypi/dm/uxskill.svg)](https://pypi.org/project/uxskill/)
 [![Discord](https://img.shields.io/badge/discord-community-cc785c?logo=discord&logoColor=white)](https://discord.gg/uxskill)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-laith0003-ux-skill-da883017/badge.svg)](https://www.tensorblock.co/mcp/servers/github-laith0003-ux-skill-da883017)
+
 
 ### Новое в 4.0: основы
 

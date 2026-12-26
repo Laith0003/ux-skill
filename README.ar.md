@@ -1210,3 +1210,6 @@ MIT. استخدمه، فرّعه، ابنِ فوقه. إن وفّر عليك ش�
 > ضع نجمة للمستودع على [github.com/Laith0003/ux-skill](https://github.com/Laith0003/ux-skill) · ثبّت عبر `pip install uxskill` أو `npx uxskill init` · تصفّح المقارنة على [uxskill.laithjunaidy.com/compare.html](https://uxskill.laithjunaidy.com/compare.html)
 
 </div>
+
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-laith0003-ux-skill-da883017/badge.svg)](https://www.tensorblock.co/mcp/servers/github-laith0003-ux-skill-da883017)
+
